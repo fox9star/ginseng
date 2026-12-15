@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="celadonPlate" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#CEE0D3"/>
+      <stop offset="70%" stop-color="#A8C2B0"/>
+      <stop offset="100%" stop-color="#84A28F"/>
+    </radialGradient>
+    <linearGradient id="amberSlice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEAA48"/>
+      <stop offset="55%" stop-color="#C76A1E"/>
+      <stop offset="100%" stop-color="#8C3A0E"/>
+    </linearGradient>
+    <linearGradient id="honeyDrop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6CA64"/>
+      <stop offset="100%" stop-color="#D47B1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#F8F4EC"/>
+  <!-- Soft dish shadow -->
+  <ellipse cx="262" cy="316" rx="164" ry="108" fill="#DDD3C1" opacity="0.55"/>
+  <!-- Celadon dish -->
+  <ellipse cx="256" cy="296" rx="162" ry="104" fill="url(#celadonPlate)" stroke="#4F6658" stroke-width="3.5"/>
+  <ellipse cx="256" cy="292" rx="134" ry="82" fill="none" stroke="#85A18F" stroke-width="2" opacity="0.7"/>
+  <!-- Honey pool on plate -->
+  <path d="M168 320 C186 355 292 365 344 330 C358 318 336 294 316 298 C275 305 190 296 168 320 Z" fill="url(#honeyDrop)" opacity="0.65"/>
+  <!-- Slice 1 (Back Left) -->
+  <g transform="translate(206, 266) rotate(-18)">
+    <ellipse cx="0" cy="6" rx="68" ry="38" fill="#6F2D0B" opacity="0.35"/>
+    <ellipse cx="0" cy="0" rx="68" ry="38" fill="url(#amberSlice)" stroke="#5A280D" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="52" ry="26" fill="none" stroke="#F6C36B" stroke-width="2" opacity="0.75"/>
+    <ellipse cx="-2" cy="-1" rx="30" ry="14" fill="#DC832E" opacity="0.7"/>
+    <path d="M-38 -12 C-18 -24 14 -24 34 -14" fill="none" stroke="#FFF4D8" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <!-- Slice 2 (Middle Right) -->
+  <g transform="translate(298, 286) rotate(16)">
+    <ellipse cx="0" cy="6" rx="68" ry="38" fill="#6F2D0B" opacity="0.35"/>
+    <ellipse cx="0" cy="0" rx="68" ry="38" fill="url(#amberSlice)" stroke="#5A280D" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="52" ry="26" fill="none" stroke="#F6C36B" stroke-width="2" opacity="0.75"/>
+    <ellipse cx="-2" cy="-1" rx="30" ry="14" fill="#DC832E" opacity="0.7"/>
+    <path d="M-36 -12 C-14 -24 16 -24 34 -14" fill="none" stroke="#FFF4D8" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+  </g>
+  <!-- Slice 3 (Front Center) -->
+  <g transform="translate(248, 326) rotate(-4)">
+    <ellipse cx="0" cy="7" rx="70" ry="39" fill="#5D2408" opacity="0.38"/>
+    <ellipse cx="0" cy="0" rx="70" ry="39" fill="url(#amberSlice)" stroke="#5A280D" stroke-width="3.2"/>
+    <ellipse cx="0" cy="0" rx="54" ry="27" fill="none" stroke="#F9CF78" stroke-width="2.2" opacity="0.8"/>
+    <ellipse cx="-2" cy="-1" rx="31" ry="14" fill="#E38D34" opacity="0.75"/>
+    <path d="M-38 -13 C-16 -25 18 -25 36 -14" fill="none" stroke="#FFF6DF" stroke-width="4.5" stroke-linecap="round" opacity="0.72"/>
+  </g>
+  <!-- Crimson silk cord bow accent on plate edge -->
+  <circle cx="366" cy="240" r="9" fill="#A8262B" stroke="#5A1517" stroke-width="2.2"/>
+  <circle cx="384" cy="252" r="9" fill="#A8262B" stroke="#5A1517" stroke-width="2.2"/>
+  <circle cx="364" cy="260" r="9" fill="#A8262B" stroke="#5A1517" stroke-width="2.2"/>
+</svg>

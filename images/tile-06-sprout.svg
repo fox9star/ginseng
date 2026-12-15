@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7F3F2" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#D1E6E4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#B9D7D4" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBE3E5" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#9FC6CB" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="leafGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#87B758"/>
+      <stop offset="100%" stop-color="#3E6E3B"/>
+    </linearGradient>
+    <linearGradient id="babyRoot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#E8D7B9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#F8F4EC"/>
+  <!-- Soft shadow beneath glass -->
+  <ellipse cx="256" cy="428" rx="88" ry="16" fill="#DDD3C1" opacity="0.55"/>
+  <!-- Glass body back & water -->
+  <path d="M174 268 L188 412 C190 426 322 426 324 412 L338 268 Z" fill="url(#glassGrad)" stroke="#6B7E7B" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M179 310 C205 304 307 316 333 308 L324 410 C322 422 190 422 188 410 Z" fill="url(#waterGrad)"/>
+  <ellipse cx="256" cy="309" rx="76" ry="11" fill="#DCEEEF" fill-opacity="0.82" stroke="#7AA5A9" stroke-width="2"/>
+  <!-- Terracotta collar rim -->
+  <path d="M168 250 L344 250 L338 286 C338 294 174 294 174 286 Z" fill="#9A5F44" stroke="#4D3224" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="256" cy="250" rx="88" ry="14" fill="#B27658" stroke="#4D3224" stroke-width="3.2"/>
+  <ellipse cx="256" cy="250" rx="72" ry="9" fill="#6F4733"/>
+  <!-- Baby ginseng roots inside water -->
+  <g stroke="#6C5238" stroke-width="2.2" fill="url(#babyRoot)" stroke-linecap="round">
+    <path d="M225 288 C222 315 216 335 224 358 C227 368 220 388 212 400 C222 390 230 375 232 360 C237 372 241 388 238 402 C245 388 245 368 238 354 C244 332 238 310 237 288 Z"/>
+    <path d="M268 288 C266 318 260 342 269 366 C272 376 266 392 258 404 C269 392 275 378 278 364 C284 378 289 390 288 402 C294 388 290 368 282 356 C286 334 282 312 280 288 Z"/>
+  </g>
+  <!-- Water bubbles -->
+  <circle cx="206" cy="356" r="3.5" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="298" cy="342" r="2.8" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="252" cy="378" r="2.4" fill="#FFFFFF" opacity="0.65"/>
+  <!-- Stems rising up -->
+  <path d="M231 252 C230 218 226 186 218 156" fill="none" stroke="#537A3A" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M274 252 C276 212 282 174 292 142" fill="none" stroke="#476D33" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Left baby ginseng 5-leaf spray -->
+  <g transform="translate(218,156)" stroke="#2E4636" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M0 0 C-18 -14 -42 -14 -54 -2 C-38 10 -16 10 0 0 Z" fill="url(#leafGreen)"/>
+    <path d="M0 0 C-24 -30 -32 -54 -14 -72 C-2 -52 2 -28 0 0 Z" fill="url(#leafGreen)"/>
+    <path d="M0 0 C-2 -34 14 -60 32 -66 C34 -42 18 -16 0 0 Z" fill="url(#leafGreen)"/>
+    <path d="M0 0 C18 -20 42 -16 54 -4 C36 8 16 10 0 0 Z" fill="url(#leafGreen)"/>
+    <path d="M0 0 C12 10 22 24 14 36 C2 26 -2 12 0 0 Z" fill="url(#leafGreen)"/>
+  </g>
+  <!-- Right taller baby ginseng 5-leaf spray -->
+  <g transform="translate(292,142)" stroke="#2E4636" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M0 0 C-22 -14 -48 -10 -58 6 C-40 16 -16 12 0 0 Z" fill="url(#leafGreen)"/>
+    <path d="M0 0 C-18 -34 -18 -64 4 -78 C14 -54 12 -24 0 0 Z" fill="url(#leafGreen)"/>
+    <path d="M0 0 C14 -32 38 -50 56 -48 C48 -24 24 -8 0 0 Z" fill="url(#leafGreen)"/>
+    <path d="M0 0 C22 -6 46 6 52 22 C32 24 12 14 0 0 Z" fill="url(#leafGreen)"/>
+    <path d="M0 0 C-8 14 -14 28 -2 38 C8 28 8 12 0 0 Z" fill="url(#leafGreen)"/>
+  </g>
+  <!-- Glass rim highlight -->
+  <path d="M180 288 L192 406" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+</svg>

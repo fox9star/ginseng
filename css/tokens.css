@@ -1,0 +1,512 @@
+/* ==========================================================================
+   비단뿌리 SILK ROOT — Design System Tokens & Shared Primitives
+   Based on 금산약초 브랜드 가이드라인 (Silk Ivory, Berry Red, Soil Brown, Jinak Green, Amber)
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --ivory: #F3EDE1;
+  --ivory-soft: #FAF6EE;
+  --ivory-card: #FBF8F1;
+  --ivory-deep: #E8DFCE;
+  --berry: #A8262B;
+  --berry-dark: #841B1F;
+  --berry-tint: rgba(168, 38, 43, 0.08);
+  --soil: #5B4430;
+  --soil-ink: #2D2117;
+  --soil-muted: #7B6450;
+  --jinak: #2E4636;
+  --jinak-light: #43644E;
+  --jinak-tint: rgba(46, 70, 54, 0.09);
+  --amber: #9A4A22;
+  --amber-tint: rgba(154, 74, 34, 0.10);
+
+  /* Borders & Shadows */
+  --line: rgba(91, 68, 48, 0.16);
+  --line-strong: rgba(91, 68, 48, 0.28);
+  --shadow-soft: 0 12px 32px rgba(45, 33, 23, 0.06);
+  --shadow-card: 0 18px 42px rgba(45, 33, 23, 0.09);
+  --shadow-tile: 0 4px 0 #D8CCB6, 0 6px 14px rgba(45, 33, 23, 0.12);
+
+  /* Typography */
+  --font-serif: 'Noto Serif KR', 'Batang', 'AppleMyungjo', Georgia, serif;
+  --font-display: 'Cormorant Garamond', 'Noto Serif KR', Georgia, serif;
+  --font-sans: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+
+  /* Spacing & Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --container: 1180px;
+
+  /* Transitions */
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  background-color: var(--ivory);
+  color: var(--soil-ink);
+  font-family: var(--font-sans);
+  line-height: 1.68;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Hanji Paper Subtle Grain + Optional Haegarim Shade Stripe Motif */
+.bg-hanji {
+  background-color: var(--ivory);
+  background-image:
+    radial-gradient(rgba(91, 68, 48, 0.03) 1px, transparent 0),
+    radial-gradient(rgba(168, 38, 43, 0.015) 1px, transparent 0);
+  background-size: 28px 28px, 41px 41px;
+  background-position: 0 0, 14px 19px;
+}
+
+.motif-haegarim {
+  background-image: repeating-linear-gradient(
+    -35deg,
+    rgba(46, 70, 54, 0.035) 0px,
+    rgba(46, 70, 54, 0.035) 2px,
+    transparent 2px,
+    transparent 16px
+  );
+}
+
+.container {
+  width: min(var(--container), calc(100% - 40px));
+  margin-inline: auto;
+}
+
+/* Silk Thread Divider (비단실 라인 모티프) */
+.silk-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 0 auto;
+  color: var(--soil-muted);
+}
+
+.silk-divider::before,
+.silk-divider::after {
+  content: '';
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, var(--line-strong), transparent);
+}
+
+/* Berry Three-Dots Motif (세 알 심볼) */
+.three-dots {
+  display: inline-grid;
+  grid-template-columns: repeat(2, 6px);
+  gap: 3px;
+  place-items: center;
+  vertical-align: middle;
+}
+
+.three-dots span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--berry);
+}
+
+.three-dots span:first-child {
+  grid-column: 1 / -1;
+}
+
+/* Typography Utilities */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--soil);
+}
+
+.section-title {
+  margin: 10px 0 14px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+  font-weight: 600;
+  line-height: 1.32;
+  letter-spacing: -0.02em;
+  color: var(--soil-ink);
+}
+
+.section-desc {
+  margin: 0;
+  color: var(--soil);
+  font-size: 1.02rem;
+  max-width: 60ch;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 24px;
+  border-radius: var(--radius-pill);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  flex-shrink: 0;
+  border: 1px solid transparent;
+  transition: transform 0.22s var(--ease-silk), background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-primary {
+  background-color: var(--jinak);
+  color: var(--ivory-soft);
+  box-shadow: 0 8px 20px rgba(46, 70, 54, 0.18);
+}
+
+.btn-primary:hover {
+  background-color: var(--jinak-light);
+}
+
+.btn-berry {
+  background-color: var(--berry);
+  color: #FFFDF9;
+  box-shadow: 0 8px 20px rgba(168, 38, 43, 0.22);
+}
+
+.btn-berry:hover {
+  background-color: var(--berry-dark);
+}
+
+.btn-outline {
+  background-color: rgba(251, 248, 241, 0.75);
+  color: var(--soil-ink);
+  border-color: var(--line-strong);
+}
+
+.btn-outline:hover {
+  background-color: var(--ivory-card);
+  border-color: var(--soil);
+}
+
+.btn-sm {
+  padding: 9px 16px;
+  font-size: 0.87rem;
+}
+
+/* Site Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background-color: rgba(243, 237, 225, 0.86);
+  border-bottom: 1px solid var(--line);
+  transition: box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.site-header.is-scrolled {
+  background-color: rgba(243, 237, 225, 0.96);
+  box-shadow: 0 6px 24px rgba(45, 33, 23, 0.06);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  height: 74px;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+.brand-wordmark {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand-ko {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--soil-ink);
+  letter-spacing: -0.02em;
+}
+
+.brand-en {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--soil-muted);
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.main-nav a {
+  position: relative;
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--soil);
+  padding: 6px 0;
+  transition: color 0.2s ease;
+}
+
+.main-nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.5px;
+  background-color: var(--berry);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s var(--ease-silk);
+}
+
+.main-nav a:hover,
+.main-nav a.is-active {
+  color: var(--soil-ink);
+}
+
+.main-nav a:hover::after,
+.main-nav a.is-active::after {
+  transform: scaleX(1);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-game-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  background-color: var(--jinak);
+  color: var(--ivory-soft);
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-game-pill:hover {
+  background-color: var(--jinak-light);
+  transform: translateY(-1px);
+}
+
+.nav-game-pill .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #E87D75;
+}
+
+.mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid var(--line-strong);
+  background: var(--ivory-card);
+  color: var(--soil-ink);
+}
+
+.mobile-drawer {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 20px 22px;
+  border-top: 1px solid var(--line);
+  background-color: var(--ivory-soft);
+}
+
+.mobile-drawer.is-open {
+  display: flex;
+}
+
+.mobile-drawer a {
+  padding: 11px 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  color: var(--soil-ink);
+}
+
+.mobile-drawer a:hover {
+  background-color: var(--ivory-deep);
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--line);
+  background-color: #EBE3D3;
+  padding: 56px 0 40px;
+  color: var(--soil);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--line);
+}
+
+.footer-tagline {
+  margin: 14px 0 18px;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--soil-ink);
+  max-width: 38ch;
+}
+
+.footer-meta {
+  font-size: 0.86rem;
+  color: var(--soil-muted);
+  line-height: 1.75;
+}
+
+.footer-col h4 {
+  margin: 0 0 14px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--soil-ink);
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 0.92rem;
+}
+
+.footer-links a:hover {
+  color: var(--berry);
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding-top: 24px;
+  font-size: 0.84rem;
+  color: var(--soil-muted);
+}
+
+/* Responsive Header & Footer */
+@media (max-width: 900px) {
+  .main-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 520px) {
+  .container {
+    width: min(var(--container), calc(100% - 28px));
+  }
+
+  .header-inner {
+    height: 64px;
+    gap: 10px;
+  }
+
+  .brand-ko {
+    font-size: 1.1rem;
+  }
+
+  .brand-en {
+    font-size: 0.65rem;
+  }
+
+  .nav-game-pill {
+    padding: 8px 13px;
+    font-size: 0.82rem;
+  }
+
+  .nav-game-pill span.hide-xs {
+    display: none;
+  }
+}
+
+/* Accessible Focus Rings */
+:focus-visible {
+  outline: 2px solid var(--berry);
+  outline-offset: 3px;
+}

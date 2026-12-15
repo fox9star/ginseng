@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>금산 인삼 사천성 — 비단뿌리 SILK ROOT</title>
+  <meta name="description" content="수삼, 홍삼, 진생베리, 다섯 잎 등 12가지 금산 인삼 일러스트 패를 비단실로 이어 맞추는 사천성 게임.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body class="bg-hanji">
+
+  <!-- Header (Shared Navigation) -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="비단뿌리 SILK ROOT 홈">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="10" r="4.2" fill="#A8262B"/>
+          <circle cx="13.5" cy="19.5" r="4.2" fill="#A8262B"/>
+          <circle cx="26.5" cy="19.5" r="4.2" fill="#A8262B"/>
+          <path d="M20 21 C20 27 16 30 16 35 M20 24 C22.5 28 24 31 23 36" stroke="#5B4430" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-wordmark">
+          <span class="brand-ko">비단뿌리</span>
+          <span class="brand-en">SILK ROOT</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="index.html#story">세 알 전설</a>
+        <a href="index.html#land-time">땅과 시간</a>
+        <a href="index.html#products">상품 스토리</a>
+        <a href="index.html#ai-esg">AI 맞춤 · 상생</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-outline btn-sm">브랜드 홈으로</a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <a href="index.html">브랜드 홈</a>
+      <a href="index.html#products">상품 스토리</a>
+      <a href="#encyclopedia">12종 인삼 패 도감</a>
+    </div>
+  </header>
+
+  <main class="game-page-main">
+    <div class="container">
+
+      <!-- Arena Header & Difficulty Switcher -->
+      <div class="arena-header">
+        <div class="arena-title-wrap">
+          <span class="eyebrow">SILK ROOT SHISEN-SHO · 금산 인삼 사천성</span>
+          <h1>같은 인삼 패 두 장을 비단실로 잇는 사천성</h1>
+          <p>두 번 이하(직선~2회 꺾임)의 빈 길로 이어지는 같은 그림 두 장을 선택해 모두 비워 보세요.</p>
+        </div>
+
+        <div class="difficulty-group" role="group" aria-label="난이도 선택">
+          <button class="diff-btn" type="button" data-diff="easy">입문 4×6</button>
+          <button class="diff-btn is-active" type="button" data-diff="normal">표준 6×8</button>
+          <button class="diff-btn" type="button" data-diff="hard">명인 8×12</button>
+        </div>
+      </div>
+
+      <!-- HUD & Control Bar -->
+      <section class="hud-bar" aria-label="게임 상태 및 제어">
+        <div class="hud-stats">
+          <div class="hud-stat">
+            <span class="label">남은 짝</span>
+            <span id="stat-pairs" class="value">24 / 24</span>
+          </div>
+          <div class="hud-stat">
+            <span class="label">경과 시간</span>
+            <span id="stat-timer" class="value">00:00</span>
+          </div>
+          <div class="hud-stat">
+            <span class="label">점수</span>
+            <span id="stat-score" class="value">0</span>
+          </div>
+          <div class="hud-stat">
+            <span class="label">연속 콤보</span>
+            <span id="stat-combo" class="value">×1</span>
+          </div>
+          <div class="hud-stat">
+            <span class="label">최고 기록</span>
+            <span id="stat-best" class="value">--:--</span>
+          </div>
+        </div>
+
+        <div class="hud-controls">
+          <button id="btn-hint" class="tool-btn" type="button" title="힌트 보기 (단축키 H)">힌트 (H)</button>
+          <button id="btn-shuffle" class="tool-btn" type="button" title="남은 패 섞기 (단축키 S)">섞기 (S)</button>
+          <button id="btn-pause" class="tool-btn" type="button" title="일시정지 (단축키 P)">일시정지</button>
+          <button id="btn-labels" class="tool-btn is-active" type="button">이름 표시</button>
+          <button id="btn-sound" class="tool-btn is-active" type="button">효과음 켜짐</button>
+          <button id="btn-restart" class="tool-btn is-berry" type="button">새 게임</button>
+        </div>
+      </section>
+
+      <!-- Game Board -->
+      <section class="board-shell" aria-label="사천성 게임 보드">
+        <div class="board-inner">
+          <div id="game-grid" class="game-grid size-normal show-labels"></div>
+          <svg id="path-overlay" class="path-overlay" aria-hidden="true"></svg>
+
+          <!-- Pause Curtain -->
+          <div id="pause-curtain" class="board-curtain" role="dialog" aria-modal="true" aria-label="일시정지">
+            <div class="curtain-card">
+              <span class="eyebrow">PAUSED · 잠시 숨 고르기</span>
+              <h2>땅이 쉬어가듯 잠시 멈췄습니다</h2>
+              <p>시간 기록이 일시 중지되었습니다. 준비되면 아래 버튼을 눌러 이어서 맞춰 보세요.</p>
+              <button id="btn-resume" class="btn btn-primary" type="button">게임 계속하기</button>
+            </div>
+          </div>
+
+          <!-- Victory Curtain -->
+          <div id="victory-curtain" class="board-curtain" role="dialog" aria-modal="true" aria-label="게임 완료">
+            <div class="curtain-card">
+              <span id="victory-badge" class="eyebrow" style="color:var(--berry);">금산 인삼 사천성 클리어</span>
+              <h2>모든 뿌리의 짝을 찾았습니다!</h2>
+              <p>금산의 여섯 해 기다림처럼 차분하고 정확하게 판을 비우셨습니다.</p>
+              <div id="victory-stats" class="victory-stats"></div>
+              <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
+                <button id="btn-play-again" class="btn btn-berry" type="button">다시 도전하기</button>
+                <a href="index.html#products" class="btn btn-outline">비단뿌리 상품 보기</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Lore Discovery Ribbon -->
+      <aside class="lore-ribbon" aria-live="polite">
+        <div id="lore-thumb" class="lore-thumb">
+          <img src="images/tile-03-berries.jpg" alt="인삼 열매">
+        </div>
+        <div class="lore-text">
+          <strong id="lore-title">짝을 맞추면 해당 금산 인삼 소재의 이야기가 열립니다</strong>
+          <p id="lore-desc">수삼, 홍삼, 붉은 열매 세 알, 해가림 밭 등 12가지 비단뿌리 일러스트 패를 연결해 보세요.</p>
+        </div>
+        <span id="lore-badge" class="lore-badge">총 12종 도감</span>
+      </aside>
+
+      <!-- 12-Tile Botanical Encyclopedia -->
+      <section id="encyclopedia" class="encyclopedia-section">
+        <div class="encyclopedia-head">
+          <div>
+            <span class="eyebrow">BOTANICAL TILES · 12종 패 도감</span>
+            <h2 class="section-title" style="margin-bottom:4px;">사천성 속 금산 인삼과 비단뿌리 이야기</h2>
+            <p class="section-desc">게임에서 짝을 맞춘 패는 ‘짝 맞춤 완료’로 기록됩니다.</p>
+          </div>
+          <span id="discovered-count" class="lore-badge" style="font-size:0.86rem;padding:8px 14px;">0 / 12 발견</span>
+        </div>
+
+        <div id="encyclopedia-grid" class="encyclopedia-grid">
+          <!-- Populated dynamically via js/game.js -->
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Toast -->
+  <div id="board-toast" class="board-toast" role="status" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 비단뿌리 SILK ROOT · 금산 인삼 사천성</span>
+        <span><a href="index.html" style="text-decoration:underline;">비단뿌리 브랜드 홈페이지로 돌아가기</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="js/brand-data.js"></script>
+  <script defer src="js/sound.js"></script>
+  <script defer src="js/shisen-engine.js"></script>
+  <script defer src="js/game.js"></script>
+</body>
+</html>

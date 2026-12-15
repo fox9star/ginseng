@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="potBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7F5F46"/>
+      <stop offset="50%" stop-color="#5B422F"/>
+      <stop offset="100%" stop-color="#3A281B"/>
+    </linearGradient>
+    <linearGradient id="potLid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8A694F"/>
+      <stop offset="100%" stop-color="#4A3423"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#F8F4EC"/>
+  <!-- Steam wisps -->
+  <path d="M220 144 C208 118 232 102 220 76" fill="none" stroke="#BDB6A8" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+  <path d="M258 134 C246 106 272 90 258 62" fill="none" stroke="#BDB6A8" stroke-width="5.5" stroke-linecap="round" opacity="0.8"/>
+  <!-- Shadow -->
+  <ellipse cx="242" cy="404" rx="124" ry="22" fill="#DDD3C1" opacity="0.6"/>
+  <!-- Spout on left -->
+  <path d="M148 272 L100 240 C92 234 98 220 112 224 L164 246 Z" fill="#523B29" stroke="#2D1F15" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Tubular earthenware handle on right -->
+  <path d="M336 276 L418 256 C432 252 436 274 420 282 L336 310 Z" fill="#634834" stroke="#2D1F15" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Main plump pot belly -->
+  <path d="M158 222 C122 254 118 352 162 386 C188 406 296 406 322 386 C366 352 362 254 326 222 Z" fill="url(#potBody)" stroke="#2D1F15" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Neck collar -->
+  <ellipse cx="242" cy="222" rx="84" ry="20" fill="#463222" stroke="#2D1F15" stroke-width="3.2"/>
+  <!-- Domed lid -->
+  <path d="M168 218 C174 172 310 172 316 218 C286 232 198 232 168 218 Z" fill="url(#potLid)" stroke="#2D1F15" stroke-width="3.2"/>
+  <!-- Lid knob -->
+  <circle cx="242" cy="176" r="16" fill="#6C4E37" stroke="#2D1F15" stroke-width="3.2"/>
+  <!-- Berry red silk ribbon tag tied on handle -->
+  <path d="M372 266 C368 294 358 318 364 340 L378 334 L388 346 C392 322 384 294 378 266 Z" fill="#A8262B" stroke="#5E1417" stroke-width="2.4"/>
+  <circle cx="374" cy="264" r="6" fill="#A8262B" stroke="#5E1417" stroke-width="2"/>
+  <!-- Clay highlight -->
+  <path d="M156 268 C142 302 146 340 166 364" fill="none" stroke="#A6856A" stroke-width="5.5" stroke-linecap="round" opacity="0.45"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="skyWash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFE7D6"/>
+      <stop offset="100%" stop-color="#F8F4EC"/>
+    </linearGradient>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87A490"/>
+      <stop offset="100%" stop-color="#5E806A"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#42634D"/>
+      <stop offset="100%" stop-color="#273D2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#F8F4EC"/>
+  <!-- Soft circular Korean seal frame -->
+  <circle cx="256" cy="256" r="176" fill="url(#skyWash)" stroke="#5B4430" stroke-width="3.2"/>
+  <clipPath id="badgeClip">
+    <circle cx="256" cy="256" r="174"/>
+  </clipPath>
+  <g clip-path="url(#badgeClip)">
+    <!-- Morning Sun / Berry Red Sun -->
+    <circle cx="176" cy="176" r="32" fill="#C94A43" opacity="0.9"/>
+    <!-- Distant Jinak mountain ridges -->
+    <path d="M70 250 Q160 170 254 228 T445 215 L445 340 L70 340 Z" fill="url(#hillBack)"/>
+    <!-- Morning mist band -->
+    <path d="M70 265 Q180 245 270 268 T450 258 L450 295 L70 295 Z" fill="#F5EFE2" opacity="0.62"/>
+    <!-- Foreground ginseng field hills -->
+    <path d="M70 292 Q190 256 320 288 T450 278 L450 440 L70 440 Z" fill="url(#hillFront)"/>
+    <!-- Traditional slanted dark ginseng shade roofs (해가림) -->
+    <g stroke="#221912" stroke-width="2.5" stroke-linejoin="round">
+      <!-- Row 1 (back) -->
+      <polygon points="150,312 365,282 375,296 160,326" fill="#3B2F26"/>
+      <!-- Row 2 (middle) -->
+      <polygon points="120,348 380,312 392,330 132,366" fill="#2E241C"/>
+      <!-- Row 3 (front) -->
+      <polygon points="95,392 405,346 420,368 110,414" fill="#241B15"/>
+    </g>
+    <!-- Wooden support posts -->
+    <g stroke="#5B4430" stroke-width="3">
+      <line x1="168" y1="324" x2="168" y2="342"/>
+      <line x1="258" y1="312" x2="258" y2="330"/>
+      <line x1="348" y1="300" x2="348" y2="318"/>
+      <line x1="146" y1="364" x2="146" y2="386"/>
+      <line x1="246" y1="350" x2="246" y2="372"/>
+      <line x1="346" y1="336" x2="346" y2="358"/>
+      <line x1="128" y1="412" x2="128" y2="438"/>
+      <line x1="250" y1="394" x2="250" y2="424"/>
+      <line x1="368" y1="376" x2="368" y2="408"/>
+    </g>
+  </g>
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#5B4430" stroke-width="3.5"/>
+</svg>

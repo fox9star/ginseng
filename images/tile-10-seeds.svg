@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="soilMound" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B4D35"/>
+      <stop offset="100%" stop-color="#3E2A1B"/>
+    </linearGradient>
+    <radialGradient id="seedGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E8C78E"/>
+      <stop offset="65%" stop-color="#C89B58"/>
+      <stop offset="100%" stop-color="#8F6531"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="#F8F4EC"/>
+  <!-- Ground shadow -->
+  <ellipse cx="256" cy="378" rx="158" ry="28" fill="#DDD3C1" opacity="0.6"/>
+  <!-- Rich Geumsan soil mound -->
+  <path d="M98 368 C118 296 178 274 256 274 C334 274 394 296 414 368 C360 384 152 384 98 368 Z" fill="url(#soilMound)" stroke="#332215" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Soil texture pebbles -->
+  <circle cx="152" cy="348" r="5" fill="#463121"/>
+  <circle cx="356" cy="342" r="6" fill="#463121"/>
+  <circle cx="298" cy="356" r="4" fill="#826146"/>
+  <circle cx="204" cy="352" r="4.5" fill="#826146"/>
+  <!-- Tiny bright sprout emerging from center -->
+  <path d="M256 278 C256 232 252 192 246 164" fill="none" stroke="#4D7D3A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M246 168 C218 144 190 148 182 166 C204 178 230 176 246 168 Z" fill="#6AA14D" stroke="#2A4620" stroke-width="2.6"/>
+  <path d="M246 166 C268 134 298 130 310 148 C294 166 266 170 246 166 Z" fill="#7DB55B" stroke="#2A4620" stroke-width="2.6"/>
+  <!-- Three plump ginseng seeds nestled in front of sprout -->
+  <!-- Left seed -->
+  <g transform="translate(186, 294) rotate(-18)">
+    <path d="M-34 0 C-34 -24 34 -24 34 0 C34 22 -34 22 -34 0 Z" fill="url(#seedGrad)" stroke="#52371A" stroke-width="3"/>
+    <path d="M-20 0 C-6 -8 8 -8 20 0" fill="none" stroke="#7A5326" stroke-width="2"/>
+  </g>
+  <!-- Right seed -->
+  <g transform="translate(324, 294) rotate(18)">
+    <path d="M-34 0 C-34 -24 34 -24 34 0 C34 22 -34 22 -34 0 Z" fill="url(#seedGrad)" stroke="#52371A" stroke-width="3"/>
+    <path d="M-20 0 C-6 -8 8 -8 20 0" fill="none" stroke="#7A5326" stroke-width="2"/>
+  </g>
+  <!-- Front center seed -->
+  <g transform="translate(256, 316)">
+    <path d="M-38 0 C-38 -27 38 -27 38 0 C38 25 -38 25 -38 0 Z" fill="url(#seedGrad)" stroke="#52371A" stroke-width="3.2"/>
+    <path d="M-22 0 C-8 -10 10 -10 22 0" fill="none" stroke="#7A5326" stroke-width="2.2"/>
+  </g>
+</svg>
