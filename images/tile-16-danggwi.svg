@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="danggwiBloom" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#B0487E"/>
+      <stop offset="65%" stop-color="#7D2352"/>
+      <stop offset="100%" stop-color="#511234"/>
+    </radialGradient>
+    <linearGradient id="danggwiLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6B9854"/>
+      <stop offset="100%" stop-color="#31522B"/>
+    </linearGradient>
+    <linearGradient id="danggwiRoot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EBDAC0"/>
+      <stop offset="100%" stop-color="#B89668"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#F8F4EC"/>
+  <ellipse cx="256" cy="422" rx="116" ry="20" fill="#DDD3C1" opacity="0.55"/>
+  <!-- Aromatic Cham-Danggwi root at bottom -->
+  <path d="M236 306 C230 338 206 376 196 406 C214 396 232 372 246 346 C248 378 248 402 256 420 C264 402 264 378 266 348 C280 374 298 396 316 406 C306 374 282 338 276 306 Z" fill="url(#danggwiRoot)" stroke="#634828" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Ribbed burgundy-green Cham-Danggwi stalk -->
+  <path d="M256 312 L256 146" stroke="#6E2D45" stroke-width="8" stroke-linecap="round"/>
+  <path d="M256 232 L182 174 M256 218 L330 162" stroke="#5D3746" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Serrated Angelica leaves -->
+  <g stroke="#243D20" stroke-width="2.4" fill="url(#danggwiLeaf)">
+    <path d="M226 256 C182 242 136 254 122 284 C156 296 198 286 226 256 Z"/>
+    <path d="M286 256 C330 242 376 254 390 284 C356 296 314 286 286 256 Z"/>
+  </g>
+  <!-- Signature Cham-Danggwi deep wine-purple umbel globes -->
+  <g stroke="#3F0C28" stroke-width="2">
+    <circle cx="176" cy="168" r="34" fill="url(#danggwiBloom)"/>
+    <circle cx="334" cy="158" r="32" fill="url(#danggwiBloom)"/>
+    <circle cx="256" cy="126" r="52" fill="url(#danggwiBloom)"/>
+  </g>
+  <!-- Tiny florets texture dots on umbels -->
+  <g fill="#E49AC1" opacity="0.72">
+    <circle cx="242" cy="112" r="4"/><circle cx="268" cy="110" r="4"/><circle cx="255" cy="96" r="4"/>
+    <circle cx="232" cy="134" r="4"/><circle cx="256" cy="130" r="4.5"/><circle cx="280" cy="134" r="4"/>
+    <circle cx="246" cy="152" r="3.5"/><circle cx="268" cy="150" r="3.5"/>
+    <circle cx="168" cy="162" r="3.5"/><circle cx="186" cy="172" r="3.5"/>
+    <circle cx="326" cy="152" r="3.5"/><circle cx="344" cy="162" r="3.5"/>
+  </g>
+</svg>

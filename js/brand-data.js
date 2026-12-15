@@ -139,6 +139,7 @@ window.SILK_ROOT_DATA = {
   tiles: [
     {
       id: 'fresh-ginseng',
+      group: 'ginseng',
       name: '금산 수삼',
       hanja: '水蔘',
       tag: '6년근 생삼',
@@ -148,6 +149,7 @@ window.SILK_ROOT_DATA = {
     },
     {
       id: 'red-ginseng',
+      group: 'ginseng',
       name: '숙성 홍삼',
       hanja: '紅蔘',
       tag: '찐 뿌리',
@@ -157,6 +159,7 @@ window.SILK_ROOT_DATA = {
     },
     {
       id: 'berries',
+      group: 'ginseng',
       name: '인삼 열매',
       hanja: '人蔘果',
       tag: '세 알 전설',
@@ -166,6 +169,7 @@ window.SILK_ROOT_DATA = {
     },
     {
       id: 'five-leaves',
+      group: 'ginseng',
       name: '다섯 잎',
       hanja: '五葉',
       tag: '브랜드 모티프',
@@ -175,6 +179,7 @@ window.SILK_ROOT_DATA = {
     },
     {
       id: 'blossom',
+      group: 'ginseng',
       name: '인삼 꽃',
       hanja: '人蔘花',
       tag: '봄의 개화',
@@ -184,6 +189,7 @@ window.SILK_ROOT_DATA = {
     },
     {
       id: 'sprout',
+      group: 'ginseng',
       name: '새싹삼',
       hanja: '苗蔘',
       tag: '첫 뿌리',
@@ -193,6 +199,7 @@ window.SILK_ROOT_DATA = {
     },
     {
       id: 'jeonggwa',
+      group: 'ginseng',
       name: '비단 정과',
       hanja: '正果',
       tag: '꿀 조림',
@@ -202,6 +209,7 @@ window.SILK_ROOT_DATA = {
     },
     {
       id: 'teacup',
+      group: 'ginseng',
       name: '사계 약초차',
       hanja: '四季茶',
       tag: '금산의 한 잔',
@@ -211,6 +219,7 @@ window.SILK_ROOT_DATA = {
     },
     {
       id: 'shade-field',
+      group: 'ginseng',
       name: '해가림 밭',
       hanja: '遮光幕',
       tag: '기다림의 그늘',
@@ -220,6 +229,7 @@ window.SILK_ROOT_DATA = {
     },
     {
       id: 'seeds',
+      group: 'ginseng',
       name: '인삼 씨앗',
       hanja: '開蔘터',
       tag: '천오백 년',
@@ -229,6 +239,7 @@ window.SILK_ROOT_DATA = {
     },
     {
       id: 'clay-pot',
+      group: 'ginseng',
       name: '전통 약탕기',
       hanja: '藥湯器',
       tag: '어머니의 효심',
@@ -238,12 +249,83 @@ window.SILK_ROOT_DATA = {
     },
     {
       id: 'stick',
+      group: 'ginseng',
       name: '여섯 해 스틱',
       hanja: '六年根',
       tag: '하루 한 포',
       image: 'images/tile-12-stick.jpg',
       story: '전통의 6년근 홍삼 농축액을 오늘날 2030의 바쁜 책상 위 하루 루틴으로 가볍게 옮겨 담은 스틱입니다.',
       linkedProduct: '여섯 해'
+    },
+    {
+      id: 'jihwang',
+      group: 'herb',
+      name: '금산 지황',
+      hanja: '地黃',
+      tag: '주력 품목',
+      image: 'images/tile-13-jihwang.svg',
+      story: '금산이 국내 대표 주산지로 손꼽히는 특화 약초. 인삼 후작지 토양과 잘 맞아 농가들이 정성껏 기르는 붉고 노란 뿌리입니다.',
+      linkedProduct: '금산 사계 약초차'
+    },
+    {
+      id: 'ginger',
+      group: 'herb',
+      name: '금산 생강',
+      hanja: '生薑',
+      tag: '주력 품목',
+      image: 'images/tile-14-ginger.svg',
+      story: '금산과 충청의 맑은 토양에서 자라 향이 알싸하고 깊은 생강. 사계 약초차 가을 블렌딩 ‘인삼골 노을’에 따뜻한 온기를 더합니다.',
+      linkedProduct: '금산 사계 약초차'
+    },
+    {
+      id: 'nurture',
+      group: 'herb',
+      name: '약초 육성',
+      hanja: '藥草育成',
+      tag: 'GAP · 전략작물',
+      image: 'images/tile-15-nurture.svg',
+      story: '지황·생강을 주력으로 삼고 당귀·우슬·잔대·약도라지를 집중 육성하며 GAP 친환경 재배 기반을 넓혀가는 금산 약초 농가의 기록입니다.',
+      linkedProduct: '첫 뿌리'
+    },
+    {
+      id: 'danggwi',
+      group: 'herb',
+      name: '금산 당귀',
+      hanja: '當歸',
+      tag: '육성 · 5대 약초',
+      image: 'images/tile-16-danggwi.svg',
+      story: '금산 5대 특색 약초 중 하나인 참당귀. 자줏빛 둥근 꽃송이만큼이나 그윽한 향을 품어 금산 약령시장에서 꾸준히 사랑받습니다.',
+      linkedProduct: '금산 사계 약초차'
+    },
+    {
+      id: 'useul',
+      group: 'herb',
+      name: '금산 우슬',
+      hanja: '牛膝',
+      tag: '육성 품목',
+      image: 'images/tile-17-useul.svg',
+      story: '마디가 소의 무릎을 닮아 ‘쇠무릎’이라 불리는 금산의 중산간 육성 약초. 마디마다 단단하게 뻗어 나가는 자연의 기운을 담았습니다.',
+      linkedProduct: '금산 사계 약초차'
+    },
+    {
+      id: 'jandae',
+      group: 'herb',
+      name: '금산 잔대',
+      hanja: '沙蔘',
+      tag: '육성 · 5대 약초',
+      image: 'images/tile-18-jandae.svg',
+      story: '청보라빛 작은 종 모양 꽃을 층층이 피우는 사삼(잔대). 금산의 서늘한 산바람을 맞고 자라는 귀한 특색 약초입니다.',
+      linkedProduct: '금산 사계 약초차'
+    },
+    {
+      id: 'doraji',
+      group: 'herb',
+      name: '약도라지',
+      hanja: '桔梗',
+      tag: '육성 · 길경',
+      image: 'images/tile-19-doraji.svg',
+      story: '다섯 갈래 별 모양 보라꽃 아래 묵직한 뿌리를 키우는 금산 약도라지. 사계 약초차 겨울 편 ‘서대산 눈길’의 부드러운 바탕이 됩니다.',
+      linkedProduct: '금산 사계 약초차'
     }
   ]
 };

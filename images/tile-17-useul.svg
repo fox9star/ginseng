@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="useulLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#76A454"/>
+      <stop offset="100%" stop-color="#365B31"/>
+    </linearGradient>
+    <linearGradient id="useulNode" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A4246"/>
+      <stop offset="100%" stop-color="#6B272B"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#F8F4EC"/>
+  <ellipse cx="256" cy="420" rx="112" ry="18" fill="#DDD3C1" opacity="0.55"/>
+  <!-- Slender vertical main stem -->
+  <path d="M256 410 L256 106" stroke="#537B40" stroke-width="8" stroke-linecap="round"/>
+  <!-- Opposite branching flower spikes -->
+  <path d="M256 206 C214 176 174 148 150 118" fill="none" stroke="#5D8247" stroke-width="4" stroke-linecap="round"/>
+  <path d="M256 206 C298 176 338 148 362 118" fill="none" stroke="#5D8247" stroke-width="4" stroke-linecap="round"/>
+  <!-- Lower & Upper opposite oval leaves -->
+  <g stroke="#243E20" stroke-width="2.6" fill="url(#useulLeaf)">
+    <path d="M248 318 C202 288 136 286 112 314 C140 344 204 344 248 318 Z"/>
+    <path d="M264 318 C310 288 376 286 400 314 C372 344 308 344 264 318 Z"/>
+    <path d="M248 214 C206 190 156 192 138 216 C164 240 214 238 248 214 Z"/>
+    <path d="M264 214 C306 190 356 192 374 216 C348 240 298 238 264 214 Z"/>
+  </g>
+  <!-- Leaf midribs -->
+  <path d="M242 318 L138 314 M270 318 L374 314 M242 214 L158 215 M270 214 L354 215" stroke="#A6CD84" stroke-width="2" stroke-linecap="round"/>
+  <!-- Iconic swollen ox-knee nodes (우슬 마디) -->
+  <ellipse cx="256" cy="318" rx="16" ry="14" fill="url(#useulNode)" stroke="#3D1416" stroke-width="2.6"/>
+  <ellipse cx="256" cy="212" rx="15" ry="13" fill="url(#useulNode)" stroke="#3D1416" stroke-width="2.6"/>
+  <!-- Spike tips with tiny green-crimson bracts -->
+  <g fill="#7A9E52" stroke="#354F24" stroke-width="1.8">
+    <ellipse cx="256" cy="96" rx="7" ry="14"/>
+    <ellipse cx="146" cy="112" rx="6" ry="12" transform="rotate(-36 146 112)"/>
+    <ellipse cx="366" cy="112" rx="6" ry="12" transform="rotate(36 366 112)"/>
+  </g>
+</svg>

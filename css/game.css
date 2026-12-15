@@ -30,6 +30,13 @@
   color: var(--soil);
 }
 
+.arena-switchers {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
 .difficulty-group {
   display: inline-flex;
   padding: 4px;
@@ -39,18 +46,21 @@
   gap: 4px;
 }
 
-.diff-btn {
-  padding: 8px 16px;
+.diff-btn,
+.deck-btn {
+  padding: 8px 15px;
   border-radius: var(--radius-pill);
   border: none;
   background: transparent;
   color: var(--soil);
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   font-weight: 600;
+  white-space: nowrap;
   transition: all 0.2s ease;
 }
 
-.diff-btn:hover {
+.diff-btn:hover,
+.deck-btn:hover {
   color: var(--soil-ink);
 }
 
@@ -58,6 +68,12 @@
   background-color: var(--jinak);
   color: #FAF6EE;
   box-shadow: 0 3px 10px rgba(46, 70, 54, 0.22);
+}
+
+.deck-btn.is-active {
+  background-color: var(--soil-ink);
+  color: #FAF6EE;
+  box-shadow: 0 3px 10px rgba(45, 33, 23, 0.18);
 }
 
 /* HUD & Controls Bar */

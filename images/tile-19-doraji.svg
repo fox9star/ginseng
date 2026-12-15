@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="dorajiPetal" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#9A8CE8"/>
+      <stop offset="65%" stop-color="#6350BE"/>
+      <stop offset="100%" stop-color="#403091"/>
+    </radialGradient>
+    <linearGradient id="dorajiRoot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#E5D4B3"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#F8F4EC"/>
+  <ellipse cx="256" cy="422" rx="116" ry="20" fill="#DDD3C1" opacity="0.55"/>
+  <!-- Forked ivory medicinal Doraji root -->
+  <path d="M238 286 C230 326 216 376 204 410 C222 394 240 362 252 336 C256 368 258 398 264 418 C272 396 274 364 274 338 C288 368 302 396 318 412 C304 374 284 328 276 286 Z" fill="url(#dorajiRoot)" stroke="#6F593B" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Stems -->
+  <path d="M256 290 L256 174 M256 238 Q326 206 346 168" fill="none" stroke="#4D7941" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Leaves -->
+  <g fill="#5D8F4B" stroke="#264221" stroke-width="2.4">
+    <path d="M248 262 C208 238 168 240 154 258 C180 278 220 276 248 262 Z"/>
+    <path d="M264 262 C304 238 344 240 358 258 C332 278 292 276 264 262 Z"/>
+  </g>
+  <!-- Characteristic unopened Doraji balloon bud -->
+  <g transform="translate(352, 148) rotate(22)">
+    <path d="M0 -34 C20 -18 24 14 0 28 C-24 14 -20 -18 0 -34 Z" fill="url(#dorajiPetal)" stroke="#2F236C" stroke-width="2.6"/>
+    <path d="M0 -34 L0 28" stroke="#B7AEFA" stroke-width="1.8" opacity="0.6"/>
+  </g>
+  <!-- Iconic 5-pointed star bellflower bloom -->
+  <g transform="translate(232, 148)">
+    <path d="M0 -84 L22 -28 L82 -26 L34 10 L52 68 L0 34 L-52 68 L-34 10 L-82 -26 L-22 -28 Z" fill="url(#dorajiPetal)" stroke="#2C2069" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Delicate petal veins -->
+    <g stroke="#C6BFFF" stroke-width="2" stroke-linecap="round" opacity="0.68">
+      <line x1="0" y1="-10" x2="0" y2="-66"/>
+      <line x1="10" y1="-4" x2="62" y2="-20"/>
+      <line x1="6" y1="8" x2="40" y2="52"/>
+      <line x1="-6" y1="8" x2="-40" y2="52"/>
+      <line x1="-10" y1="-4" x2="-62" y2="-20"/>
+    </g>
+    <!-- Pale cream star stigma center -->
+    <circle cx="0" cy="0" r="14" fill="#F8E7A2" stroke="#5A4A1F" stroke-width="2"/>
+  </g>
+</svg>

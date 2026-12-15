@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="trayWood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9A724C"/>
+      <stop offset="100%" stop-color="#65472C"/>
+    </linearGradient>
+    <linearGradient id="sproutA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#94C662"/>
+      <stop offset="100%" stop-color="#3E6B38"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#F8F4EC"/>
+  <ellipse cx="256" cy="398" rx="164" ry="26" fill="#DDD3C1" opacity="0.58"/>
+  <!-- Wooden Geumsan seedling nursery tray -->
+  <polygon points="94,302 256,238 418,302 256,368" fill="#463120" stroke="#2D1E13" stroke-width="3.2" stroke-linejoin="round"/>
+  <polygon points="94,302 256,368 256,406 94,338" fill="url(#trayWood)" stroke="#2D1E13" stroke-width="3.2" stroke-linejoin="round"/>
+  <polygon points="418,302 256,368 256,406 418,338" fill="#795636" stroke="#2D1E13" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Rich soil cells inside tray -->
+  <g fill="#5C412B" stroke="#362417" stroke-width="1.8">
+    <ellipse cx="182" cy="302" rx="28" ry="12"/>
+    <ellipse cx="256" cy="272" rx="28" ry="12"/>
+    <ellipse cx="330" cy="302" rx="28" ry="12"/>
+    <ellipse cx="256" cy="332" rx="30" ry="13"/>
+  </g>
+  <!-- Four thriving Geumsan medicinal herb seedlings -->
+  <g stroke="#294423" stroke-width="2.4" stroke-linejoin="round">
+    <!-- Left seedling -->
+    <path d="M182 300 L182 238" stroke="#4F7B3D" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M182 246 C154 226 132 232 126 248 C148 258 170 256 182 246 Z" fill="url(#sproutA)"/>
+    <path d="M182 244 C202 216 226 218 232 234 C214 248 196 250 182 244 Z" fill="url(#sproutA)"/>
+    <!-- Back center tallest seedling -->
+    <path d="M256 270 L256 182" stroke="#426D34" stroke-width="5" stroke-linecap="round"/>
+    <path d="M256 196 C222 170 194 176 186 196 C214 210 240 206 256 196 Z" fill="url(#sproutA)"/>
+    <path d="M256 192 C284 160 318 164 326 184 C302 200 274 202 256 192 Z" fill="url(#sproutA)"/>
+    <path d="M256 184 C244 146 254 120 266 112 C276 136 270 164 256 184 Z" fill="#82B953"/>
+    <!-- Right seedling -->
+    <path d="M330 300 L330 236" stroke="#4F7B3D" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M330 246 C302 224 280 228 276 244 C298 256 318 254 330 246 Z" fill="url(#sproutA)"/>
+    <path d="M330 244 C354 218 378 222 384 238 C366 252 346 252 330 244 Z" fill="url(#sproutA)"/>
+    <!-- Front center seedling -->
+    <path d="M256 330 L256 266" stroke="#4F7B3D" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M256 276 C228 254 202 258 196 276 C220 288 244 286 256 276 Z" fill="url(#sproutA)"/>
+    <path d="M256 274 C282 248 310 250 316 268 C294 282 272 282 256 274 Z" fill="url(#sproutA)"/>
+  </g>
+  <!-- Subtle Berry Red nurture seal badge -->
+  <circle cx="380" cy="144" r="24" fill="#A8262B" stroke="#5A1417" stroke-width="2.5"/>
+  <circle cx="380" cy="137" r="3.5" fill="#FAF6EE"/>
+  <circle cx="373" cy="149" r="3.5" fill="#FAF6EE"/>
+  <circle cx="387" cy="149" r="3.5" fill="#FAF6EE"/>
+</svg>

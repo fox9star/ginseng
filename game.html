@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>금산 인삼 사천성 — 비단뿌리 SILK ROOT</title>
-  <meta name="description" content="수삼, 홍삼, 진생베리, 다섯 잎 등 12가지 금산 인삼 일러스트 패를 비단실로 이어 맞추는 사천성 게임.">
+  <meta name="description" content="수삼, 홍삼, 진생베리부터 지황·생강·당귀·우슬·잔대·약도라지까지 19가지 금산 인삼·약초 일러스트 패를 비단실로 이어 맞추는 사천성 게임.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
@@ -52,25 +52,32 @@
     <div id="mobile-drawer" class="mobile-drawer">
       <a href="index.html">브랜드 홈</a>
       <a href="index.html#products">상품 스토리</a>
-      <a href="#encyclopedia">12종 인삼 패 도감</a>
+      <a href="#encyclopedia">19종 인삼·약초 패 도감</a>
     </div>
   </header>
 
   <main class="game-page-main">
     <div class="container">
 
-      <!-- Arena Header & Difficulty Switcher -->
+      <!-- Arena Header & Difficulty / Deck Switcher -->
       <div class="arena-header">
         <div class="arena-title-wrap">
-          <span class="eyebrow">SILK ROOT SHISEN-SHO · 금산 인삼 사천성</span>
-          <h1>같은 인삼 패 두 장을 비단실로 잇는 사천성</h1>
+          <span class="eyebrow">SILK ROOT SHISEN-SHO · 금산 인삼·약초 사천성</span>
+          <h1>금산 인삼과 약초 패를 비단실로 잇는 사천성</h1>
           <p>두 번 이하(직선~2회 꺾임)의 빈 길로 이어지는 같은 그림 두 장을 선택해 모두 비워 보세요.</p>
         </div>
 
-        <div class="difficulty-group" role="group" aria-label="난이도 선택">
-          <button class="diff-btn" type="button" data-diff="easy">입문 4×6</button>
-          <button class="diff-btn is-active" type="button" data-diff="normal">표준 6×8</button>
-          <button class="diff-btn" type="button" data-diff="hard">명인 8×12</button>
+        <div class="arena-switchers">
+          <div class="difficulty-group" role="group" aria-label="패 구성 선택">
+            <button class="deck-btn is-active" type="button" data-deck="all">전체 19종</button>
+            <button class="deck-btn" type="button" data-deck="ginseng">인삼 12종</button>
+            <button class="deck-btn" type="button" data-deck="herb">금산 약초 7종</button>
+          </div>
+          <div class="difficulty-group" role="group" aria-label="난이도 선택">
+            <button class="diff-btn" type="button" data-diff="easy">입문 4×6</button>
+            <button class="diff-btn is-active" type="button" data-diff="normal">표준 6×8</button>
+            <button class="diff-btn" type="button" data-diff="hard">명인 8×12</button>
+          </div>
         </div>
       </div>
 
@@ -147,21 +154,28 @@
           <img src="images/tile-03-berries.jpg" alt="인삼 열매">
         </div>
         <div class="lore-text">
-          <strong id="lore-title">짝을 맞추면 해당 금산 인삼 소재의 이야기가 열립니다</strong>
-          <p id="lore-desc">수삼, 홍삼, 붉은 열매 세 알, 해가림 밭 등 12가지 비단뿌리 일러스트 패를 연결해 보세요.</p>
+          <strong id="lore-title">짝을 맞추면 해당 금산 인삼·약초의 이야기가 열립니다</strong>
+          <p id="lore-desc">수삼, 홍삼, 진생베리부터 지황·생강·당귀·우슬·잔대·약도라지까지 19가지 일러스트 패를 연결해 보세요.</p>
         </div>
-        <span id="lore-badge" class="lore-badge">총 12종 도감</span>
+        <span id="lore-badge" class="lore-badge">총 19종 도감</span>
       </aside>
 
-      <!-- 12-Tile Botanical Encyclopedia -->
+      <!-- 19-Tile Botanical Encyclopedia -->
       <section id="encyclopedia" class="encyclopedia-section">
         <div class="encyclopedia-head">
           <div>
-            <span class="eyebrow">BOTANICAL TILES · 12종 패 도감</span>
-            <h2 class="section-title" style="margin-bottom:4px;">사천성 속 금산 인삼과 비단뿌리 이야기</h2>
+            <span class="eyebrow">BOTANICAL TILES · 19종 패 도감</span>
+            <h2 class="section-title" style="margin-bottom:4px;">사천성 속 금산 인삼과 특화 약초 이야기</h2>
             <p class="section-desc">게임에서 짝을 맞춘 패는 ‘짝 맞춤 완료’로 기록됩니다.</p>
           </div>
-          <span id="discovered-count" class="lore-badge" style="font-size:0.86rem;padding:8px 14px;">0 / 12 발견</span>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+            <div class="difficulty-group" role="group" aria-label="도감 분류">
+              <button class="deck-btn lore-filter-btn is-active" type="button" data-lore-group="all">전체 19종</button>
+              <button class="deck-btn lore-filter-btn" type="button" data-lore-group="ginseng">인삼 12종</button>
+              <button class="deck-btn lore-filter-btn" type="button" data-lore-group="herb">금산 약초 7종</button>
+            </div>
+            <span id="discovered-count" class="lore-badge" style="font-size:0.86rem;padding:8px 14px;">0 / 19 발견</span>
+          </div>
         </div>
 
         <div id="encyclopedia-grid" class="encyclopedia-grid">

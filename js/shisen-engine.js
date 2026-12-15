@@ -216,10 +216,11 @@ window.ShisenEngine = (function () {
       throw new Error('Board cell count must be even');
     }
 
+    const orderedIds = shuffleArray(tileIds);
     const pool = [];
     const pairsNeeded = totalCells / 2;
     for (let i = 0; i < pairsNeeded; i += 1) {
-      const id = tileIds[i % tileIds.length];
+      const id = orderedIds[i % orderedIds.length];
       pool.push(id, id);
     }
 

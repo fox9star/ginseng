@@ -14,15 +14,24 @@
     hard: { label: '명인 8×12', rows: 8, cols: 12, className: 'size-hard' }
   };
 
+  const DECKS = {
+    all: { label: '전체 19종', filter: () => true },
+    ginseng: { label: '인삼 12종', filter: (t) => t.group === 'ginseng' },
+    herb: { label: '금산 약초 7종', filter: (t) => t.group === 'herb' }
+  };
+
   const TILE_MAP = new Map(data.tiles.map((t) => [t.id, t]));
   const BEST_KEY_PREFIX = 'silk_root_best_';
 
-  // Read optional URL difficulty param (?level=easy|normal|hard)
+  // Read optional URL params (?level=easy|normal|hard&deck=all|ginseng|herb)
   const params = new URLSearchParams(window.location.search);
   const initialDiff = DIFFICULTIES[params.get('level')] ? params.get('level') : 'normal';
+  const initialDeck = DECKS[params.get('deck')] ? params.get('deck') : 'all';
 
   const state = {
     difficulty: initialDiff,
+    deck: initialDeck,
+    encyclopediaFilter: 'all',
     grid: [],
     selected: null,
     hintPair: null,
@@ -149,7 +158,10 @@
 
   function renderEncyclopedia() {
     if (!encyclopediaGrid) return;
-    encyclopediaGrid.innerHTML = data.tiles.map((tile) => {
+    const filteredTiles = data.tiles.filter((tile) =>
+      state.encyclopediaFilter === 'all' || tile.group === state.encyclopediaFilter
+    );
+    encyclopediaGrid.innerHTML = filteredTiles.map((tile) => {
       const unlocked = state.discoveredIds.has(tile.id);
       return `
         <article class="tile-lore-card ${unlocked ? 'is-discovered' : ''}">
@@ -276,10 +288,12 @@
     `;
   }
 
-  function startNewGame(diff = state.difficulty) {
+  function startNewGame(diff = state.difficulty, deck = state.deck) {
     state.difficulty = DIFFICULTIES[diff] ? diff : 'normal';
+    state.deck = DECKS[deck] ? deck : 'all';
     const cfg = DIFFICULTIES[state.difficulty];
-    const tileIds = data.tiles.map((t) => t.id);
+    const deckCfg = DECKS[state.deck];
+    const tileIds = data.tiles.filter(deckCfg.filter).map((t) => t.id);
 
     state.grid = engine.generateBoard(cfg.rows, cfg.cols, tileIds);
     state.selected = null;
@@ -299,6 +313,9 @@
 
     document.querySelectorAll('.diff-btn').forEach((btn) => {
       btn.classList.toggle('is-active', btn.dataset.diff === state.difficulty);
+    });
+    document.querySelectorAll('.deck-btn').forEach((btn) => {
+      btn.classList.toggle('is-active', btn.dataset.deck === state.deck);
     });
 
     if (pauseCurtain) pauseCurtain.classList.remove('is-visible');
@@ -508,7 +525,23 @@
 
   document.querySelectorAll('.diff-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
-      startNewGame(btn.dataset.diff);
+      startNewGame(btn.dataset.diff, state.deck);
+    });
+  });
+
+  document.querySelectorAll('.deck-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      startNewGame(state.difficulty, btn.dataset.deck);
+    });
+  });
+
+  document.querySelectorAll('.lore-filter-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.encyclopediaFilter = btn.dataset.loreGroup || 'all';
+      document.querySelectorAll('.lore-filter-btn').forEach((el) => {
+        el.classList.toggle('is-active', el === btn);
+      });
+      renderEncyclopedia();
     });
   });
 

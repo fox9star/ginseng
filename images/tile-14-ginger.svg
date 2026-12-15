@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="gingerSkin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAD099"/>
+      <stop offset="55%" stop-color="#D2A45A"/>
+      <stop offset="100%" stop-color="#A67432"/>
+    </linearGradient>
+    <radialGradient id="gingerFlesh" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFF7CD"/>
+      <stop offset="75%" stop-color="#F1DA7E"/>
+      <stop offset="100%" stop-color="#D7AF4E"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="#F8F4EC"/>
+  <ellipse cx="256" cy="396" rx="154" ry="26" fill="#DDD3C1" opacity="0.58"/>
+  <!-- Fresh bamboo-green sprout tips -->
+  <path d="M242 184 C236 144 246 108 264 92 C272 118 264 152 258 184 Z" fill="#7AAE4F" stroke="#2D4A22" stroke-width="2.6"/>
+  <path d="M312 198 C322 162 342 138 362 128 C362 154 344 182 328 206 Z" fill="#89BD5B" stroke="#2D4A22" stroke-width="2.6"/>
+  <!-- Main knobby ginger rhizome -->
+  <path d="M114 314 C104 282 132 252 166 258 C178 232 214 218 232 184 C248 176 266 180 272 206 C284 228 296 226 306 202 C318 188 338 196 340 220 C354 244 388 244 402 274 C414 304 392 338 358 338 C340 338 326 358 302 364 C272 372 252 356 226 358 C196 360 176 382 146 374 C118 366 118 338 114 314 Z" fill="url(#gingerSkin)" stroke="#68461B" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Characteristic ginger papery rings -->
+  <path d="M174 268 C184 294 180 322 168 344" fill="none" stroke="#8F6127" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M236 232 C252 256 252 288 240 318" fill="none" stroke="#8F6127" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M312 246 C322 272 318 304 306 330" fill="none" stroke="#8F6127" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Freshly sliced bright yellow ginger round in foreground -->
+  <g transform="translate(330, 356) rotate(-10)">
+    <ellipse cx="0" cy="4" rx="54" ry="34" fill="#9A6D2E"/>
+    <ellipse cx="0" cy="0" rx="54" ry="34" fill="url(#gingerFlesh)" stroke="#704B1B" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="40" ry="23" fill="none" stroke="#E0BE5C" stroke-width="2" stroke-dasharray="6 4"/>
+  </g>
+</svg>
